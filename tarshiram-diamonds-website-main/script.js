@@ -34,7 +34,7 @@ function updateCart() {
         div.className = "cart-item";
 
         div.innerHTML = `
-            <span>${item.name} - ₹${item.price}</span>
+            <span>${item.name} - ₹${item.price.toLocaleString("en-IN")}</span>
             <button onclick="removeItem(${index})">Remove</button>
         `;
 
@@ -48,7 +48,7 @@ function updateCart() {
 
     cartCount.innerText = cart.length;
 
-    totalElement.innerText = total;
+    totalElement.innerText = total.toLocaleString("en-IN");
 
 }
 
@@ -63,6 +63,10 @@ function removeItem(index) {
 
 
 function clearCart() {
+
+    if (cart.length === 0) {
+        return;
+    }
 
     cart = [];
 
