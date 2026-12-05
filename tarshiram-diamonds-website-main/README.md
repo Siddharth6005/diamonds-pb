@@ -16,17 +16,22 @@ The main objective of this project is to create a simple, attractive and user-fr
 
 ## Features
 
-1. Premium homepage design.
-2. Navigation bar.
-3. Jewellery collection categories.
-4. Product gallery with images and prices.
-5. Add to Cart functionality.
-6. Remove products from cart.
-7. Clear shopping cart.
-8. Automatic total price calculation.
-9. About Us section.
-10. Contact information.
-11. Responsive website design.
+1. Sticky navigation bar with live cart item counter and smooth section scrolling.
+2. Full-width hero banner and collection category highlights (Beads Necklaces, Pearl Collection, Natural Gemstones, Silver Jewellery).
+3. Featured product gallery with images and INR (`₹`) pricing:
+   - **Elegant Necklace** – ₹2,499
+   - **Classic Earrings** – ₹1,499
+   - **Luxury Ring** – ₹1,999
+   - **Premium Bracelet** – ₹1,299
+4. Client-side shopping cart (`script.js`) supporting Add to Cart, per-item Remove, Clear Cart, and automatic total calculation.
+5. About Us, Why Choose Us, and Bengaluru showroom Contact sections with Instagram link.
+
+## Showroom & Contact
+
+- **Address:** 6th Main, 3rd Cross, RPC Layout, Vijayanagar II Stage, Bengaluru – 560104
+- **Email:** tarshiramdiamonds@gmail.com
+- **Phone:** +91 7483787841
+- **Instagram:** [@tarshiram_diamonds](https://www.instagram.com/tarshiram_diamonds/)
 
 ## Project Structure
 
